@@ -43,4 +43,4 @@ jobs:
   osv:
     # SHA-pinned per org policy. `# main` records what the SHA was at the time, so a
     # reviewer can tell an intentional bump from a drifted one.
-    uses: bounded-systems/ci-workflows/.github/workflows/osv-scan.yml@fb7ca62fd9fb8af90af1097a0b21ee703c103dc4 # main
+    uses: bounded-systems/ci-workflows/.github/workflows/osv-scan.yml@0248d2cd6ee05d6b49cccc7bb8bcd93a9c582def # main
